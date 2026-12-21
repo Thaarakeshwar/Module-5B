@@ -1,4 +1,4 @@
-# NumPy Program: Replace the Second Column in a 2D Array
+## EX 23:NumPy Program: Replace the Second Column in a 2D Array
 
 ## 🎯 Aim
 To write a **NumPy** program that deletes the second column from a given 2D array and inserts a new column at the same position.
@@ -11,9 +11,26 @@ To write a **NumPy** program that deletes the second column from a given 2D arra
 5. **Display Result**: Print the updated array with the replaced column.
 
 ## 🧾 Program
+```
+import numpy as np
 
-Add code here
+arr = np.array([
+    [10, 20, 30],
+    [40, 50, 60],
+    [70, 80, 90]
+])
 
+new_column = np.array([100, 200, 300])
+
+arr = np.delete(arr, 1, axis=1)
+arr = np.insert(arr, 1, new_column, axis=1)
+
+print(f"The original array after replacing the second column is:\n{arr}")
+```
 ## Output
 
+<img width="927" height="278" alt="image" src="https://github.com/user-attachments/assets/8da8906f-40a0-4f0d-b677-26cb6864e385" />
+
+
 ## Result
+Thus, the Python NumPy program to delete the second column from a 2D array and insert a new column at the same position was successfully implemented and executed, and the output was verified.
