@@ -31,7 +31,8 @@ print(f"\nThe column-wise sorted array is:\n{sorted_arr}")
 ```
 ## Output
 
-<img width="515" height="356" alt="{EE4F4C97-DDD8-4E86-8E63-7E6B64F18B2F}" src="https://github.com/user-attachments/assets/8246c63a-42a7-47d9-9ce8-1f5a4f538b57" />
+<img width="921" height="376" alt="image" src="https://github.com/user-attachments/assets/9608b176-2b66-4edf-97e0-b77c81c4802f" />
+
 
 ## Result
 Thus, the Python NumPy program to sort the elements of each column in a 2D array in ascending order was successfully implemented and executed, and the output was verified.
@@ -65,7 +66,8 @@ print(f"The indices where x is greater than or equal to y are: {indices}")
 ```
 ## Output
 
-<img width="886" height="223" alt="{4E299779-D613-405C-9AF8-E2885D5E3021}" src="https://github.com/user-attachments/assets/be9b5481-6a9d-4c5f-b322-595b3dc780f9" />
+<img width="922" height="248" alt="image" src="https://github.com/user-attachments/assets/5f95ca2d-55e0-4809-ba0c-e6da25d32b16" />
+
 
 ## Result
 Thus, the Python NumPy program to find the indices where elements of array x are greater than or equal to the corresponding elements of array y was successfully implemented and executed, and the output was verified.
@@ -101,7 +103,8 @@ print(f"The original array after replacing the second column is:\n{arr}")
 ```
 ## Output
 
-<img width="636" height="234" alt="{82EF5BC1-A445-48B0-B171-AC4FC6004A00}" src="https://github.com/user-attachments/assets/6ce89906-90d3-47f0-b87a-951c8abb99a8" />
+<img width="927" height="278" alt="image" src="https://github.com/user-attachments/assets/8da8906f-40a0-4f0d-b677-26cb6864e385" />
+
 
 ## Result
 Thus, the Python NumPy program to delete the second column from a 2D array and insert a new column at the same position was successfully implemented and executed, and the output was verified.
@@ -140,7 +143,8 @@ print(f"The DataFrame is:\n{df}")
 ```
 ## Output
 
-<img width="437" height="314" alt="{62CAB888-5408-41E5-A373-333AE275C945}" src="https://github.com/user-attachments/assets/293abff5-3c39-4d80-9606-d46e4b58a36a" />
+<img width="926" height="327" alt="image" src="https://github.com/user-attachments/assets/c639085b-82eb-429f-abfc-649f742d4b6b" />
+
 
 ## Result
 Thus, the Python Pandas program to create and display a DataFrame using a dictionary with custom index labels was successfully implemented and executed, and the output was verified.
@@ -184,7 +188,8 @@ print(f"The combined DataFrame is:\n{new_df}")
 ```
 ## Output
 
-<img width="467" height="513" alt="{C183085E-9DC4-4E21-822E-C68AAF6E689D}" src="https://github.com/user-attachments/assets/6c9947aa-1d35-4498-b5c2-30a7a7c9df9d" />
+<img width="926" height="537" alt="image" src="https://github.com/user-attachments/assets/3eec6deb-25f5-4a92-9da1-5194e541a0ec" />
+
 
 ## Result
 Thus, the Python Pandas program to join two DataFrames row-wise using pd.concat() was successfully implemented and executed, and the output was verified.
